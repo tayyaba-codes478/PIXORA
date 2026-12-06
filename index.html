@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f7f3">
+    <meta name="description" content="PIXORA — Discover a curated world of digital art and creative expression.">
+    <title>PIXORA — Art Beyond Imagination</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="announcement">
+        <span>✳</span> A curated space for creative minds
+        <span class="announcement-right">EST. 2026</span>
+    </div>
+
+    <header class="header">
+        <a href="#" class="logo">pixora<span>.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="active">Home</a>
+            <a href="#gallery">Explore</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="favorites-nav" id="favoritesNav">
+                <span>♡</span> Favorites <b id="favoriteCount">0</b>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="eyebrow"><span></span> THE CREATIVE COLLECTION</div>
+                <h1>Art is not what<br>you see. It's what<br><em>you feel.</em></h1>
+                <p>A little corner of the internet dedicated to beautiful ideas, bold colors and extraordinary creativity.</p>
+
+                <div class="hero-buttons">
+                    <a href="#gallery" class="primary-btn">Explore Gallery <span>↗</span></a>
+                    <a href="#about" class="text-btn">Our Story <span>→</span></a>
+                </div>
+
+                <div class="hero-note">
+                    <div class="avatar-stack">
+                        <span>✦</span><span>✿</span><span>◈</span>
+                    </div>
+                    <p><strong>Curated with creativity</strong><br>Made for art lovers everywhere</p>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="art-main">
+                    <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=1000" alt="Colorful abstract artwork">
+                </div>
+                <div class="art-small">
+                    <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=500" alt="Abstract colorful painting">
+                </div>
+                <div class="floating-label">CREATIVITY<br>HAS NO LIMITS ✳</div>
+                <div class="hero-circle">PX<br><span>01</span></div>
+            </div>
+
+            <div class="hero-bottom">
+                <span>SCROLL TO DISCOVER</span>
+                <span class="scroll-line"></span>
+                <span>01 — 04</span>
+            </div>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+            <div class="section-heading">
+                <div>
+                    <div class="eyebrow"><span></span> THE COLLECTION</div>
+                    <h2>Explore the <em>extraordinary.</em></h2>
+                </div>
+                <p>Discover artworks that inspire, challenge and bring imagination to life.</p>
+            </div>
+
+            <div class="gallery-toolbar">
+                <div class="filter-list" id="filterList">
+                    <button class="filter-btn active" data-category="All">All Works</button>
+                    <button class="filter-btn" data-category="Abstract">Abstract</button>
+                    <button class="filter-btn" data-category="Nature">Nature</button>
+                    <button class="filter-btn" data-category="Minimal">Minimal</button>
+                    <button class="filter-btn" data-category="Photography">Photography</button>
+                </div>
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="search" id="searchInput" placeholder="Search artworks...">
+                </div>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid"></div>
+            <div class="empty-state" id="emptyState">
+                <span>✳</span>
+                <h3>No artwork found</h3>
+                <p>Try another search or category.</p>
+                <button id="resetSearch">Show all artworks</button>
+            </div>
+        </section>
+
+        <section class="quote-section" id="about">
+            <div class="quote-decoration">“</div>
+            <div class="eyebrow"><span></span> A NOTE ABOUT ART</div>
+            <h2>Every piece tells a story.<br><em>What's yours?</em></h2>
+            <p>PIXORA is a digital space where creativity meets curiosity. Explore different styles, discover new perspectives and find inspiration in every detail.</p>
+            <a href="#gallery" class="primary-btn">Find Your Inspiration <span>↗</span></a>
+        </section>
+
+        <section class="newsletter">
+            <div>
+                <div class="eyebrow"><span></span> STAY INSPIRED</div>
+                <h2>A little creativity<br>in your <em>inbox.</em></h2>
+            </div>
+            <form id="newsletterForm">
+                <label for="emailInput">GET CREATIVE UPDATES</label>
+                <div class="email-row">
+                    <input type="email" id="emailInput" placeholder="Your email address" required>
+                    <button type="submit">Join Us ↗</button>
+                </div>
+                <p id="newsletterMessage">Inspiration looks good on you. No spam, ever.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#" class="logo">pixora<span>.</span></a>
+        <p>Art, ideas & everything in between.</p>
+        <div class="footer-right">
+            <span>© 2026 PIXORA</span>
+            <a href="#home">BACK TO TOP ↑</a>
+        </div>
+    </footer>
+
+    <div class="modal" id="artModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close preview">×</button>
+            <img src="" alt="" id="modalImage">
+            <div class="modal-info">
+                <div>
+                    <span id="modalCategory"></span>
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalDescription"></p>
+                </div>
+                <button id="modalFavorite" class="modal-favorite">♡ Save</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">Added to favorites</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
